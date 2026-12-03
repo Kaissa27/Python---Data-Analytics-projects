@@ -37,4 +37,4 @@ def visualize_test_scores():
     print(f"Highest Score: {max(scores)}% | Lowest Score: {min(scores)}%")
 
 if __name__ == "__main__":
-    visualize_test_scores()
+    visualize_test_scores() 
