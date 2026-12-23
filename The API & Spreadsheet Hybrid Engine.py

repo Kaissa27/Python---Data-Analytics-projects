@@ -1,5 +1,5 @@
 import pandas as pd
-import json
+import json 
 
 def analyze_conversion_funnel():
     # 1. THE DATA SOURCES
