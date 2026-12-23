@@ -1,5 +1,5 @@
 def analyze_survey():
-    # Raw data: [Name, Favorite Color, Age]
+    # Raw data: [Name,Favorite Color,Age]
     raw_responses = [
         ["alice ", "BLUE", "25"],
         ["  BOB", "red", " 30"],
